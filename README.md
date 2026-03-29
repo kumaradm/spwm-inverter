@@ -6,7 +6,7 @@
 
 ## 2. Key Features
 
-- **Controller:** SPWM generation via Arduino Uno Timer1 interrupts (Mode 8).
+- **Control Logic:** SPWM generation via Arduino Uno Timer1 interrupts (Mode 8).
 - **Switching Frequency:** Using 16 kHz switching frequency for balanced efficiency, waveform quality, and silent operation.
 - **High Power Handling:** Utilizes BTS7960 motor driver capable of handling up to 43A peak current.
 

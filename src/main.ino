@@ -47,8 +47,9 @@ void setup()
 
 void loop()
 {
-  if(gateOn){
-    if(positiveHalf)
+  if (gateOn)
+  {
+    if (positiveHalf)
     {
       PORTB = (PORTB | bit(G1)) & ~bit(G2);
     }
@@ -67,7 +68,7 @@ ISR(TIMER1_OVF_vect)
 {
   static int i = 1;
 
-  if(i >= NO_OF_PULSES)
+  if (i >= NO_OF_PULSES)
   { 
     i = 0;
     gateOn = true;
@@ -75,7 +76,8 @@ ISR(TIMER1_OVF_vect)
   
   OCR1A = lookUp[i];
   
-  if(i == NO_OF_PULSES - 1){
+  if (i == NO_OF_PULSES - 1)
+  {
     positiveHalf = !positiveHalf;
     gateOn = false;
   }

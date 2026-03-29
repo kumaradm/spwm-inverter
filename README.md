@@ -12,7 +12,7 @@
 
 ## 3. System Architecture
 
-![System Architecture](./docs/images/Architecture.png)
+![System Architecture](./docs/images/architecture.png)
 
 ## 4. Hardware Components
 

@@ -3,6 +3,7 @@
 **PWM (Pulse Width Modulation)** is a technique used to control the on/off duration of a pulse, which known as **the duty cycle**. By varying the duty cycle, we can alter the average DC voltage delivered to the load.
 
 ![Pulse Width Modulation](./images/PWM.png)
+
 **Firgure 1** Pulse Width Modulation
 
 Supposed a pulse has a voltage range of **0 - 10V**:
@@ -13,6 +14,7 @@ Supposed a pulse has a voltage range of **0 - 10V**:
 Since a sine voltage is an analog voltage that varies continuously over time, we can mimic this behavior by modulating the duty cycle in a sinusoidal pattern. This technique called SPWM (**Sinusoidal Pulse Width Modulation**), illustrated in **Figure 2**. 
 
 ![SWPM Waveform Generation](./images/SPWM.png)
+
 **Figure 2** SPWM Waveform Generation
 
 ## 2. Building the SPWM Inverter
@@ -24,6 +26,7 @@ Since a sine voltage is an analog voltage that varies continuously over time, we
 **Control/Power Stage**: Arduino Uno, BTS7960 Motor Driver, and Step-Up Transformer.
 
 ![BTS7960 Motor Driver Schematic](./images/BTS7960.png)
+
 **Figure 3** BTS7960 Motor Driver Schematic
 
 **Choosing Switching Frequency**
@@ -60,6 +63,7 @@ In a separate test, the system successfully powered a laptop charger approximate
 ## 3. Evaluations
 
 ![Output Waveform](./images/Output_Waveform.png)
+
 **Figure 4** Result's Waveform
 
 **Figure 4** shows that the output waveform under load exhibits significant **clipping** transitioning from the intended **Pure Sine Wave** into what is technically referred to as a **Modified Square Wave**. This deviation is attributed to several factors:
